@@ -35,9 +35,7 @@ const safeIcon = computed(() =>
       <div class="chart">
         <slot name="chart">{{ chart }}</slot>
       </div>
-      <div class="gaba">
-        ガバ <span>{{ gaba }}</span>
-      </div>
+      <div class="gaba">ガバ <span>{{ gaba }}</span></div>
     </aside>
     <footer>
       <img :src="safeIcon" alt="" />
