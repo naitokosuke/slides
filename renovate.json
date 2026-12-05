@@ -1,0 +1,55 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended", "schedule:weekly"],
+  "timezone": "Asia/Tokyo",
+  "minimumReleaseAge": "3 days",
+  "packageRules": [
+    {
+      "groupName": "Slidev",
+      "matchPackageNames": ["@slidev/**", "prettier-plugin-slidev"]
+    },
+    {
+      "groupName": "Vite+",
+      "matchPackageNames": [
+        "vite-plus",
+        "vite",
+        "@voidzero-dev/**",
+        "vitest",
+        "@vitest/**"
+      ]
+    },
+    {
+      "description": "tsrs is the experimental checker behind `vize check`",
+      "groupName": "Vize",
+      "matchPackageNames": ["vize", "@vizejs/**", "oxlint-plugin-vize", "tsrs"]
+    },
+    {
+      "groupName": "Iconify",
+      "matchPackageNames": ["@iconify-json/**", "@iconify/**"]
+    },
+    {
+      "groupName": "Cloudflare",
+      "matchPackageNames": ["cf", "wrangler", "@cloudflare/**"]
+    },
+    {
+      "groupName": "GitHub Actions",
+      "matchManagers": ["github-actions"]
+    },
+    {
+      "description": "Same packages as minimumReleaseAgeExclude in pnpm-workspace.yaml",
+      "matchPackageNames": [
+        "vite-plus",
+        "@voidzero-dev/**",
+        "oxlint",
+        "@oxlint/**",
+        "oxlint-tsgolint",
+        "@oxlint-tsgolint/**",
+        "oxfmt",
+        "@oxfmt/**",
+        "vitest",
+        "@vitest/**"
+      ],
+      "minimumReleaseAge": null
+    }
+  ]
+}
