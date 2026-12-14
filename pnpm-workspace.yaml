@@ -9,38 +9,39 @@ packages:
 
 catalogs:
   slidev:
-    "@slidev/cli": ^53.0.0
-    "@slidev/client": ^53.0.0
+    "@slidev/cli": ^53.2.1
+    "@slidev/client": ^53.2.1
     "@slidev/theme-default": latest
     "@slidev/theme-seriph": latest
-    "@slidev/types": ^53.0.0
-    vue: ^3.5.44
-    vue-router: ^5.4.0
-    "@vueuse/integrations": ^15.0.0
+    "@slidev/types": ^53.2.1
+    vue: ^3.5.47
+    vue-router: ^5.6.1
+    "@vueuse/integrations": ^15.1.0
     prettier-plugin-slidev: ^1.0.5
-    unocss: ^66.11.0
+    unocss: ^66.13.0
     markdown-it-magic-link: ^0.1.4
-    playwright-chromium: ^1.64.1
+    playwright-chromium: ^1.65.2
 
   iconify:
-    "@iconify-json/carbon": ^1.2.29
-    "@iconify-json/devicon": ^1.2.71
-    "@iconify-json/healthicons": ^1.2.14
-    "@iconify-json/logos": ^1.2.17
-    "@iconify-json/material-icon-theme": ^1.2.73
+    "@iconify-json/carbon": ^1.2.30
+    "@iconify-json/devicon": ^1.2.87
+    "@iconify-json/healthicons": ^1.2.19
+    "@iconify-json/logos": ^1.2.21
+    "@iconify-json/material-icon-theme": ^1.2.78
     "@iconify-json/mdi": ^1.2.3
-    "@iconify-json/noto": ^1.2.9
-    "@iconify-json/openmoji": ^1.2.29
-    "@iconify-json/simple-icons": ^1.2.100
+    "@iconify-json/noto": ^1.2.10
+    "@iconify-json/openmoji": ^1.2.34
+    "@iconify-json/simple-icons": ^1.2.105
     "@iconify-json/skill-icons": ^1.2.4
     "@iconify-json/twemoji": ^1.2.5
     "@iconify-json/uim": ^1.2.3
-    "@iconify/json": ^2.2.547
+    "@iconify/json": ^2.2.565
 
   lint:
-    vize: ^0.745.0
+    vize: ^0.839.0
     # Experimental checker for `vize check`; only prereleases are published, so pin exactly
-    tsrs: 0.24.0-ts7.1.0-beta
+    # Keep it equal to the tsrs that vite-plus depends on, so only one copy is installed
+    tsrs: 7.1.0-beta.tsrs7
 
   script:
     gunshi: ^0.37.3
@@ -50,26 +51,25 @@ catalogs:
     "@braintree/sanitize-url": ^7.1.2
 
   types:
-    "@types/node": ^26.6.5
+    "@types/node": ^26.6.11
     "@types/prompts": ^2.4.9
     "@types/seedrandom": ^3.0.8
-    "@cloudflare/workers-types": ^5.20261024.1
+    "@cloudflare/workers-types": ^5.20261202.1
 
   cloudflare:
-    # cf is in open beta, so pin exactly
-    cf: 1.0.0-beta.26
-    wrangler: ^4.156.0
+    cf: ^1.1.0
+    wrangler: 4.171.0
 
   tooling:
-    vite-plus: 1.4.0
+    vite-plus: 1.9.0
     typescript: ^7.0.2
-    rimraf: ^6.1.3
+    rimraf: ^6.1.4
     execa: ^10.2.1
     fast-glob: ^3.3.3
-    prettier: ^3.9.10
+    prettier: ^3.10.2
     taze: ^21.3.0
-    pnpm: ^12.15.0
-    vite: npm:@voidzero-dev/vite-plus-core@1.4.0
+    pnpm: ^12.26.0
+    vite: npm:@voidzero-dev/vite-plus-core@8.4.0
 
   misc:
     gray-matter: ^4.0.3
@@ -78,18 +78,18 @@ catalogs:
     seedrandom: ^3.0.5
 
   site:
-    nuxt: ^4.6.2
-    vue: ^3.5.44
-    vue-router: ^5.4.0
-    "@nuxt/fonts": ^1.1.0
-    "@unocss/nuxt": ^66.11.0
-    unocss: ^66.11.0
+    nuxt: ^4.7.1
+    vue: ^3.5.47
+    vue-router: ^5.6.1
+    "@nuxt/fonts": ^1.2.2
+    "@unocss/nuxt": ^66.13.0
+    unocss: ^66.13.0
 
   content:
     canvas-confetti: ^1.9.4
-    gsap: ^3.15.0
+    gsap: ^3.15.1
     js-confetti: ^0.13.1
-    "@unocss/preset-icons": ^66.11.0
+    "@unocss/preset-icons": ^66.13.0
 
 allowBuilds:
   esbuild: true
@@ -99,6 +99,8 @@ allowBuilds:
   workerd: true
 overrides:
   vite@*: catalog:tooling
+  # magic-string 1.4.5 throws "index out of bounds" in @nuxt/fonts' font-family injection, failing `nuxt generate` in site/
+  magic-string@1: 1.4.4
 peerDependencyRules:
   allowAny:
     - vite
