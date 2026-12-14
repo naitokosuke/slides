@@ -57,8 +57,7 @@ catalogs:
     "@cloudflare/workers-types": ^5.20261202.1
 
   cloudflare:
-    # cf is a 1.0 release candidate, so pin exactly
-    cf: 1.0.0-rc.7
+    cf: ^1.1.0
     wrangler: 4.171.0
 
   tooling:
