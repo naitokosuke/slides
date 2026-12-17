@@ -1,4 +1,39 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>naitokosuke/renovate-config"]
+  "extends": ["github>naitokosuke/renovate-config"],
+  "packageRules": [
+    {
+      "groupName": "Slidev",
+      "matchPackageNames": ["@slidev/**", "prettier-plugin-slidev"]
+    },
+    {
+      "description": "tsrs is the experimental checker behind `vize check`",
+      "groupName": "Vize",
+      "matchPackageNames": ["tsrs"]
+    },
+    {
+      "groupName": "Iconify",
+      "matchPackageNames": ["@iconify-json/**", "@iconify/**"]
+    },
+    {
+      "groupName": "Cloudflare",
+      "matchPackageNames": ["cf", "wrangler", "@cloudflare/**"]
+    },
+    {
+      "description": "Same packages as minimumReleaseAgeExclude in pnpm-workspace.yaml",
+      "matchPackageNames": [
+        "vite-plus",
+        "@voidzero-dev/**",
+        "oxlint",
+        "@oxlint/**",
+        "oxlint-tsgolint",
+        "@oxlint-tsgolint/**",
+        "oxfmt",
+        "@oxfmt/**",
+        "vitest",
+        "@vitest/**"
+      ],
+      "minimumReleaseAge": null
+    }
+  ]
 }
