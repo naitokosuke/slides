@@ -38,10 +38,10 @@ catalogs:
     "@iconify/json": ^2.2.565
 
   lint:
-    vize: ^0.839.0
+    vize: ^0.932.0
     # Experimental checker for `vize check`; only prereleases are published, so pin exactly
     # Keep it equal to the tsrs that vite-plus depends on, so only one copy is installed
-    tsrs: 7.1.0-beta.tsrs7
+    tsrs: 7.1.0
 
   script:
     gunshi: ^0.37.3
