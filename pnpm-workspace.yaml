@@ -9,11 +9,11 @@ packages:
 
 catalogs:
   slidev:
-    "@slidev/cli": ^53.2.1
-    "@slidev/client": ^53.2.1
+    "@slidev/cli": ^53.5.2
+    "@slidev/client": ^53.5.2
     "@slidev/theme-default": latest
     "@slidev/theme-seriph": latest
-    "@slidev/types": ^53.2.1
+    "@slidev/types": ^53.5.2
     vue: ^3.5.47
     vue-router: ^5.6.1
     "@vueuse/integrations": ^15.1.0

@@ -11,10 +11,10 @@ ignoredBuiltDependencies:
 catalogs:
   # Slidev プレゼンテーション環境
   slidev-presentation:
-    "@slidev/cli": ^53.2.1
+    "@slidev/cli": ^53.5.2
     "@slidev/theme-default": latest
     "@slidev/theme-seriph": latest
-    "@slidev/types": ^53.2.1
+    "@slidev/types": ^53.5.2
     "@iconify-json/logos": ^1.2.21
     "@iconify-json/material-icon-theme": ^1.2.78
     "@iconify-json/material-symbols": ^1.2.39
