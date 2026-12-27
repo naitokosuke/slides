@@ -19,6 +19,11 @@
       "allowedVersions": "<6.1.0"
     },
     {
+      "description": "@nuxt/fonts fails to generate the site with magic-string 1.4.5 and later",
+      "matchPackageNames": ["magic-string"],
+      "allowedVersions": "<1.4.5"
+    },
+    {
       "description": "Same packages as minimumReleaseAgeExclude in pnpm-workspace.yaml",
       "matchPackageNames": [
         "vite-plus",
