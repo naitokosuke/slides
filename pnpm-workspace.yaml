@@ -9,6 +9,7 @@ packages:
 
 catalogs:
   slidev:
+    "@slidev/addon-comark": ^53.5.2
     "@slidev/cli": ^53.5.2
     "@slidev/client": ^53.5.2
     "@slidev/theme-default": latest

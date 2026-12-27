@@ -289,6 +289,9 @@ catalogs:
       specifier: ^5.6.1
       version: 5.6.1
   slidev:
+    '@slidev/addon-comark':
+      specifier: ^53.5.2
+      version: 53.5.2
     '@slidev/cli':
       specifier: ^53.5.2
       version: 53.5.2
@@ -424,12 +427,15 @@ importers:
       '@iconify/json':
         specifier: catalog:iconify
         version: 2.2.565
+      '@slidev/addon-comark':
+        specifier: catalog:slidev
+        version: 53.5.2(9d93d5b970f92d2039e4bea2353043d4)
       '@slidev/cli':
         specifier: catalog:slidev
-        version: 53.5.2(1fbf052edbfafe4d9083baca68c87593)
+        version: 53.5.2(3bc5ddd0f1ee74584b47e457adb8bea0)
       '@slidev/client':
         specifier: catalog:slidev
-        version: 53.5.2(692b46d2727e0115347e31b778d6cfd6)
+        version: 53.5.2(0d52646ecad4bf5a8661f4582164cb77)
       '@slidev/theme-default':
         specifier: catalog:slidev
         version: 0.25.0
@@ -1025,6 +1031,12 @@ packages:
 
   '@colordx/core@7.3.0':
     resolution: {integrity: sha512-LVzTTPhX7wpy7TkGjouA9zbbCBIw92RGm7ZQqSKFE0oYE3sMx2FGXz90eVpgw7k/+wrrY+qJ86nHXifZWMS5jA==}
+
+  '@comark/markdown-it@0.4.0':
+    resolution: {integrity: sha512-GsNpVqjaYgq7x7DSG7VHP3Y8A9HRrsPCVwmhvR4M9jqMiC9bkmcMN5EHc9SEvpRwMXP02HIKA6C8y6KLUkUtPQ==}
+    peerDependencies:
+      '@types/markdown-it': '*'
+      markdown-it: ^14.0.0
 
   '@cspotcode/source-map-support@0.8.1':
     resolution: {integrity: sha512-IchNf6dN4tHoMFIn/7OE8LWZ19Y6q/67Bmf6vnGREv8RSbBVb9LPJxEcnwrcwX6ixSvaiGoomAUvu4YSxXrVgw==}
@@ -2776,6 +2788,10 @@ packages:
   '@sindresorhus/merge-streams@4.0.0':
     resolution: {integrity: sha512-tlqY9xq5ukxTUZBmoOp+m61cqwQD5pHJtFY3Mn8CA8ps6yghLH/Hw8UPdqg4OLmFW3IFlcXnQNmo/dh8HzXYIQ==}
     engines: {node: '>=18'}
+
+  '@slidev/addon-comark@53.5.2':
+    resolution: {integrity: sha512-H1eHRp/kep3gmvnGm3Zb+n5ITkiyzmyn7iEsLnWgpuxHmXsqIlJWq4Vp3fCFwa9absVma4+sm1/NvTYlH98FKg==}
+    engines: {node: '>=22.12.0'}
 
   '@slidev/addon-drawing@53.5.2':
     resolution: {integrity: sha512-9X6VFc+fzV6oDtRsj1TdGbiiFkIkisKqS2fjpLqdTvk6pmzBGewb7la6q5ow7sVzr+YcoDbceZHJtr8RCVhq5A==}
@@ -8125,6 +8141,12 @@ snapshots:
 
   '@colordx/core@7.3.0': {}
 
+  '@comark/markdown-it@0.4.0(@types/markdown-it@14.2.0)(markdown-it@14.3.1)':
+    dependencies:
+      '@types/markdown-it': 14.2.0
+      js-yaml: 4.3.2
+      markdown-it: 14.3.1
+
   '@cspotcode/source-map-support@0.8.1':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.9
@@ -9742,6 +9764,46 @@ snapshots:
 
   '@sindresorhus/merge-streams@4.0.0': {}
 
+  '@slidev/addon-comark@53.5.2(9d93d5b970f92d2039e4bea2353043d4)':
+    dependencies:
+      '@comark/markdown-it': 0.4.0(@types/markdown-it@14.2.0)(markdown-it@14.3.1)
+      '@slidev/types': 53.5.2(655ba7c39f4a9d2bb78d5c2c8d0e6853)
+    transitivePeerDependencies:
+      - '@devframes/agentic'
+      - '@farmfe/core'
+      - '@nuxt/kit'
+      - '@oxc-project/types'
+      - '@pinia/colada'
+      - '@rsbuild/core'
+      - '@rspack/core'
+      - '@svgr/core'
+      - '@svgx/core'
+      - '@types/markdown-it'
+      - '@unocss/astro'
+      - '@unocss/postcss'
+      - '@unocss/webpack'
+      - '@vue/compiler-sfc'
+      - '@vue/compiler-vapor'
+      - bun-types-no-globals
+      - cac
+      - crossws
+      - esbuild
+      - katex
+      - markdown-it
+      - mermaid
+      - monaco-editor
+      - ocache
+      - pinia
+      - rolldown
+      - rollup
+      - srvx
+      - supports-color
+      - svelte
+      - typescript
+      - unloader
+      - vite
+      - webpack
+
   '@slidev/addon-drawing@53.5.2(655ba7c39f4a9d2bb78d5c2c8d0e6853)':
     dependencies:
       '@slidev/types': 53.5.2(655ba7c39f4a9d2bb78d5c2c8d0e6853)
@@ -10111,7 +10173,7 @@ snapshots:
       - vue
       - webpack
 
-  '@slidev/cli@53.5.2(1fbf052edbfafe4d9083baca68c87593)':
+  '@slidev/cli@53.5.2(3bc5ddd0f1ee74584b47e457adb8bea0)':
     dependencies:
       '@antfu/ni': 30.6.0
       '@antfu/utils': 9.3.0
@@ -10130,7 +10192,7 @@ snapshots:
       '@slidev/addon-recording': 53.5.2(655ba7c39f4a9d2bb78d5c2c8d0e6853)
       '@slidev/addon-twoslash': 53.5.2(38121bf3efe09448720895badc7bf948)
       '@slidev/addon-vueuse-motion': 53.5.2(7b0d8e72bb2d74e4d8ee634ea7fd845d)
-      '@slidev/client': 53.5.2(692b46d2727e0115347e31b778d6cfd6)
+      '@slidev/client': 53.5.2(0d52646ecad4bf5a8661f4582164cb77)
       '@slidev/export': 53.5.2(e295492df63f3699e4a06267dc89e188)
       '@slidev/parser': 53.5.2(655ba7c39f4a9d2bb78d5c2c8d0e6853)
       '@slidev/types': 53.5.2(655ba7c39f4a9d2bb78d5c2c8d0e6853)
@@ -10152,7 +10214,7 @@ snapshots:
       magic-string-stack: 2.0.0
       markdown-exit: 2.1.3
       markdown-it-footnote: 4.0.0
-      markdown-it-github-alerts: 1.0.1(markdown-it@15.2.1)
+      markdown-it-github-alerts: 1.0.1(markdown-it@14.3.1)
       mlly: 1.8.2
       obug: 3.0.0
       open: 11.0.4
@@ -10183,6 +10245,7 @@ snapshots:
       yargs: 18.2.1
       zod: 4.6.7
     optionalDependencies:
+      '@slidev/addon-comark': 53.5.2(9d93d5b970f92d2039e4bea2353043d4)
       playwright-chromium: 1.65.2
     transitivePeerDependencies:
       - '@arethetypeswrong/core'
@@ -10243,7 +10306,7 @@ snapshots:
       - vue-tsc
       - webpack
 
-  '@slidev/client@53.5.2(692b46d2727e0115347e31b778d6cfd6)':
+  '@slidev/client@53.5.2(0d52646ecad4bf5a8661f4582164cb77)':
     dependencies:
       '@antfu/utils': 9.3.0
       '@iconify-json/carbon': 1.2.30
@@ -10266,7 +10329,7 @@ snapshots:
       floating-vue: 5.4.0(@nuxt/kit@4.7.1(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.4)(mlly@1.8.2)(oxc-parser@0.153.0)(rolldown@1.3.4)(unplugin@3.7.0(@voidzero-dev/vite-plus-core@8.4.5000(@types/node@26.6.11)(@vue/language-core@3.3.13)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.69.3)(webpack@5.110.3(cssnano@9.9.0(postcss@8.5.35))(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.11)))))(vue@3.5.47(typescript@7.0.2))
       fuse.js: 7.5.0
       lz-string: 1.5.0
-      markdown-it-github-alerts: 1.0.1(markdown-it@15.2.1)
+      markdown-it-github-alerts: 1.0.1(markdown-it@14.3.1)
       nanotar: 0.3.0
       pptxgenjs: 4.0.1
       shiki: 4.8.2
@@ -13752,9 +13815,9 @@ snapshots:
 
   markdown-it-footnote@4.0.0: {}
 
-  markdown-it-github-alerts@1.0.1(markdown-it@15.2.1):
+  markdown-it-github-alerts@1.0.1(markdown-it@14.3.1):
     dependencies:
-      markdown-it: 15.2.1
+      markdown-it: 14.3.1
 
   markdown-it-magic-link@0.1.4:
     dependencies:
