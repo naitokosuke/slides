@@ -2,7 +2,7 @@
   "name": "slides",
   "type": "module",
   "private": true,
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.31.0",
   "scripts": {
     "create:slide": "node scripts/picker.ts create",
     "build:slide": "rimraf dist && node scripts/picker.ts build",
@@ -31,6 +31,7 @@
     "@iconify-json/twemoji": "catalog:iconify",
     "@iconify-json/uim": "catalog:iconify",
     "@iconify/json": "catalog:iconify",
+    "@slidev/addon-comark": "catalog:slidev",
     "@slidev/cli": "catalog:slidev",
     "@slidev/client": "catalog:slidev",
     "@slidev/theme-default": "catalog:slidev",

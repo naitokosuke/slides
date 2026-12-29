@@ -8,16 +8,8 @@ components.d.ts
 *.log
 *-export*
 
-# Devenv
-.devenv*
-devenv.local.nix
-devenv.local.yaml
-
 # direnv
 .direnv
-
-# pre-commit
-.pre-commit-config.yaml
 
 # Claude Code preview servers, set up per machine
 .claude/launch.json
