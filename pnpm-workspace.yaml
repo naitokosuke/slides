@@ -25,18 +25,18 @@ catalogs:
 
   iconify:
     "@iconify-json/carbon": ^1.2.30
-    "@iconify-json/devicon": ^1.2.95
+    "@iconify-json/devicon": ^1.2.96
     "@iconify-json/healthicons": ^1.2.19
     "@iconify-json/logos": ^1.2.21
-    "@iconify-json/material-icon-theme": ^1.2.78
+    "@iconify-json/material-icon-theme": ^1.2.79
     "@iconify-json/mdi": ^1.2.3
     "@iconify-json/noto": ^1.2.10
     "@iconify-json/openmoji": ^1.2.36
-    "@iconify-json/simple-icons": ^1.2.107
+    "@iconify-json/simple-icons": ^1.2.108
     "@iconify-json/skill-icons": ^1.2.4
     "@iconify-json/twemoji": ^1.2.5
     "@iconify-json/uim": ^1.2.3
-    "@iconify/json": ^2.2.573
+    "@iconify/json": ^2.2.574
 
   lint:
     vize: ^0.935.0
@@ -55,7 +55,7 @@ catalogs:
     "@types/node": ^26.6.12
     "@types/prompts": ^2.4.9
     "@types/seedrandom": ^3.0.8
-    "@cloudflare/workers-types": ^5.20261223.1
+    "@cloudflare/workers-types": ^5.20261227.1
 
   cloudflare:
     cf: ^1.4.0
@@ -64,7 +64,7 @@ catalogs:
   tooling:
     vite-plus: 1.12.0
     typescript: ^7.1.2
-    rimraf: ^6.1.6
+    rimraf: ^6.1.7
     execa: ^10.2.1
     fast-glob: ^3.3.3
     prettier: ^3.10.3

@@ -207,8 +207,8 @@ catalogs:
       specifier: ^1.2.30
       version: 1.2.30
     '@iconify-json/devicon':
-      specifier: ^1.2.95
-      version: 1.2.95
+      specifier: ^1.2.96
+      version: 1.2.96
     '@iconify-json/healthicons':
       specifier: ^1.2.19
       version: 1.2.19
@@ -216,8 +216,8 @@ catalogs:
       specifier: ^1.2.21
       version: 1.2.21
     '@iconify-json/material-icon-theme':
-      specifier: ^1.2.78
-      version: 1.2.78
+      specifier: ^1.2.79
+      version: 1.2.79
     '@iconify-json/mdi':
       specifier: ^1.2.3
       version: 1.2.3
@@ -228,8 +228,8 @@ catalogs:
       specifier: ^1.2.36
       version: 1.2.36
     '@iconify-json/simple-icons':
-      specifier: ^1.2.107
-      version: 1.2.107
+      specifier: ^1.2.108
+      version: 1.2.108
     '@iconify-json/skill-icons':
       specifier: ^1.2.4
       version: 1.2.4
@@ -240,8 +240,8 @@ catalogs:
       specifier: ^1.2.3
       version: 1.2.3
     '@iconify/json':
-      specifier: ^2.2.573
-      version: 2.2.573
+      specifier: ^2.2.574
+      version: 2.2.574
   lint:
     tsrs:
       specifier: 7.1.0
@@ -342,8 +342,8 @@ catalogs:
       specifier: ^3.10.3
       version: 3.10.3
     rimraf:
-      specifier: ^6.1.6
-      version: 6.1.6
+      specifier: ^6.1.7
+      version: 6.1.7
     taze:
       specifier: ^21.4.0
       version: 21.4.0
@@ -358,8 +358,8 @@ catalogs:
       version: 1.12.0
   types:
     '@cloudflare/workers-types':
-      specifier: ^5.20261223.1
-      version: 5.20261223.1
+      specifier: ^5.20261227.1
+      version: 5.20261227.1
     '@types/node':
       specifier: ^26.6.12
       version: 26.6.12
@@ -393,7 +393,7 @@ importers:
         version: 1.2.30
       '@iconify-json/devicon':
         specifier: catalog:iconify
-        version: 1.2.95
+        version: 1.2.96
       '@iconify-json/healthicons':
         specifier: catalog:iconify
         version: 1.2.19
@@ -402,7 +402,7 @@ importers:
         version: 1.2.21
       '@iconify-json/material-icon-theme':
         specifier: catalog:iconify
-        version: 1.2.78
+        version: 1.2.79
       '@iconify-json/mdi':
         specifier: catalog:iconify
         version: 1.2.3
@@ -414,7 +414,7 @@ importers:
         version: 1.2.36
       '@iconify-json/simple-icons':
         specifier: catalog:iconify
-        version: 1.2.107
+        version: 1.2.108
       '@iconify-json/skill-icons':
         specifier: catalog:iconify
         version: 1.2.4
@@ -426,7 +426,7 @@ importers:
         version: 1.2.3
       '@iconify/json':
         specifier: catalog:iconify
-        version: 2.2.573
+        version: 2.2.574
       '@slidev/addon-comark':
         specifier: catalog:slidev
         version: 53.5.2(33c673495fa359fe66ca8d27f56f6673)
@@ -489,7 +489,7 @@ importers:
         version: 1.5.4
       rimraf:
         specifier: catalog:tooling
-        version: 6.1.6
+        version: 6.1.7
       seedrandom:
         specifier: catalog:misc
         version: 3.0.5
@@ -609,7 +609,7 @@ importers:
     devDependencies:
       '@cloudflare/workers-types':
         specifier: catalog:types
-        version: 5.20261223.1
+        version: 5.20261227.1
       cf:
         specifier: catalog:cloudflare
         version: 1.4.0(@types/node@26.6.12)
@@ -1004,8 +1004,8 @@ packages:
   '@cloudflare/workers-types@5.20261217.1':
     resolution: {integrity: sha512-0Mav2trcrOoKasQhMZ23WjvmwMMRGfM2obbKsn24dWEq6i/75pZHy/4qNLkqrPQZjNG1N02o3zZokwbw74Zdqg==}
 
-  '@cloudflare/workers-types@5.20261223.1':
-    resolution: {integrity: sha512-PEjuRkN/BvRDV2Wi56s2LQLjmQplNfApEa9eA27NLV+Nk5NGjSpoharpasnc16Dxs7TesTsu+fsN3FOqXdGiHA==}
+  '@cloudflare/workers-types@5.20261227.1':
+    resolution: {integrity: sha512-IOfKM+ZSuVV98MrvvPOaHxArNLGr253KD8hLmrYJhBiiWKYydffJpN18qr78mxt16g0nEQ2djrYM27gRppFDBA==}
 
   '@cloudflare/workers-utils@0.67.1':
     resolution: {integrity: sha512-VOobtXfJ3bn1+SxNNywwKzP/I0hxteHygZI8hPjoxqXSBgsIARDrhCuLE3pkhiMCjSep/I9BBhaKjHKqW85otA==}
@@ -1253,8 +1253,8 @@ packages:
   '@iconify-json/carbon@1.2.30':
     resolution: {integrity: sha512-54GoLfi17qzhbdwOAbYvzpRBz2QNYAekghLyEHv1GpQN/Jmd3c/la8T71109n8lfmyWknPcLi/+OTAIT1VL0IA==}
 
-  '@iconify-json/devicon@1.2.95':
-    resolution: {integrity: sha512-W7mfYEkOCFc6NTJ1FbnBgZGSkpZc7O+JM8QSNgql+KCXj4gZ06Qzbi1qEusYAv0i/ZgtEcyAM+bLbEvdKtHMGg==}
+  '@iconify-json/devicon@1.2.96':
+    resolution: {integrity: sha512-rfvESd26aFnYh9xz1WOXthKedy7D2ylrVs/FLJgRFmKeboa+LC16H5zNBbkKkBBSLwnXLKN7t7hAauR4O2I3cw==}
 
   '@iconify-json/healthicons@1.2.19':
     resolution: {integrity: sha512-jRaKa56h4awlupz6s9tD6HA8DiwD2TdTIbUx1cFq9egQ44vij9f++A0TPKE/vXS6agm1MCwlIGBCjeYRletsgw==}
@@ -1262,8 +1262,8 @@ packages:
   '@iconify-json/logos@1.2.21':
     resolution: {integrity: sha512-iGTg0qaVfEvrmz7Cml9zDlv8S5wSOjn9Jg4MoTml9o/GKpMDbeF/tgtbPfR7/0UhzMnBfmmiKeyG6hlR3KpaaA==}
 
-  '@iconify-json/material-icon-theme@1.2.78':
-    resolution: {integrity: sha512-ToIcUF6SAcmsZu6KYAWuu29qlJrV3WQF1qHJLxMI8ibXx6x34lNyD/s0D8wmnKiCgc/P1U5t3oVa0zJOdLQ2RQ==}
+  '@iconify-json/material-icon-theme@1.2.79':
+    resolution: {integrity: sha512-ixQrQqb7jApxyrXHDOJhdacKaxVlZ2azkGQMjjER1P18iyiJWIcuk5iDYD01ng0XHNyRS0Y7SnW0++ju3VoYnA==}
 
   '@iconify-json/mdi@1.2.3':
     resolution: {integrity: sha512-O3cLwbDOK7NNDf2ihaQOH5F9JglnulNDFV7WprU2dSoZu3h3cWH//h74uQAB87brHmvFVxIOkuBX2sZSzYhScg==}
@@ -1277,8 +1277,8 @@ packages:
   '@iconify-json/ph@1.2.2':
     resolution: {integrity: sha512-PgkEZNtqa8hBGjHXQa4pMwZa93hmfu8FUSjs/nv4oUU6yLsgv+gh9nu28Kqi8Fz9CCVu4hj1MZs9/60J57IzFw==}
 
-  '@iconify-json/simple-icons@1.2.107':
-    resolution: {integrity: sha512-rSewGYyWwItIp+wn9sUC6V4ILwwkOxYaVVrw3Tn/oL3R1OuQUEvgyY7Tu9B9sJCBwq2b2yogbyJ7xaxa7EFXFA==}
+  '@iconify-json/simple-icons@1.2.108':
+    resolution: {integrity: sha512-aZDRhPQgRxPI+8DdTVjWl50D6Ui0utcbqgRpppZT7HH5L8qo3YnGMhAA8T7GIPhRPDQx+zfu+fkFeWvq+VtJtw==}
 
   '@iconify-json/skill-icons@1.2.4':
     resolution: {integrity: sha512-S6iRKHGlGCb/zfx3Isv1TBe5PunbDE5FEwJcaXji60+yRZMrcFFtYEI1xivKqaGKXyVZ508yjGDItsehQdJmSg==}
@@ -1292,8 +1292,8 @@ packages:
   '@iconify-json/uim@1.2.3':
     resolution: {integrity: sha512-rCOU5nrRbcg5s5ZhL9Esoj/acyPeb6hPetVQYMJ18/wJwYsQtcwrFJXy6XOwyFs9TTLnjFGynLJO/TYihOQtDg==}
 
-  '@iconify/json@2.2.573':
-    resolution: {integrity: sha512-ELbvau0je7bIlPFLFju0khtt4QE37cukgLsDD47khZ4vui+o/xE83Lmly7GzGvilew1quPfyr+j9+spkM5JRSw==}
+  '@iconify/json@2.2.574':
+    resolution: {integrity: sha512-u7mqQ3qYpJIFicbme9j9JN0VdveY3OzTL77Cnvj0m3E87MKjRlL7ZAVZZJmOZ0o10IA/toMC5S6jXQLgXvDW1w==}
 
   '@iconify/types@2.0.0':
     resolution: {integrity: sha512-+wluvCrRhXrhyOmRDJ3q8mux9JkKy5SJ/v8ol2tu4FVjyYvtEzkc/3pK15ET6RKg4b4w4BmTk1+gsCUhf21Ykg==}
@@ -1473,8 +1473,8 @@ packages:
   '@isaacs/nonrecursive-glob-match@1.1.0':
     resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
 
-  '@isaacs/nonrecursive-glob-match@1.1.13':
-    resolution: {integrity: sha512-ap2HdFYRGVOtvlEWco4U6rroKG8eFIjVCZPggbCBzctGQ/b/U6AFpfYiQazEkpo7aHxf6e7rJjjuRttbcgCylQ==}
+  '@isaacs/nonrecursive-glob-match@1.1.14':
+    resolution: {integrity: sha512-eqjzNmPw1AyLqUOgS+CPLPCYk05vmZ1yXZeUg+Mv0Fg2YTCtPWVT87/Mf9Ybmhdvp4MSpUQofsme45w6pj+p9Q==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -4951,8 +4951,8 @@ packages:
     resolution: {integrity: sha512-OwXjVP2svY5EyLY75Vek96C8qK43gqrt4xsZ+qSILdnaEiJPXkd62mcfUSNx/TQErQRdu5uM5kF67sfONragKw==}
     engines: {node: 18 || 20 || >=22}
 
-  glob@15.0.15:
-    resolution: {integrity: sha512-pCsvw1D5SH+xXpdQlJvTeWpC7KaiRK0B5odOKqhtRa5UgOOWlsfdT62vjwNqALiNhRpsy9EY9WhlkTmdtE2lZg==}
+  glob@15.0.20:
+    resolution: {integrity: sha512-zbhDoU5polLwHCs+HMtGxj9JmcOtIu/hZu1nJ2l5HPpG/63m5/RN+hxbbrkQ482YYTgcOLiU0XL8tTuHACVrzQ==}
     engines: {node: 20 || >=22}
 
   global-directory@4.0.1:
@@ -5621,8 +5621,8 @@ packages:
     resolution: {integrity: sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==}
     engines: {node: 18 || 20 || >=22}
 
-  minimatch@11.0.27:
-    resolution: {integrity: sha512-HQaSFmoT5Cy7s1cXEk2XeYHHywac41rzs7TKboATQgUyaXmgEt+V+MEBknUdMkDTSaEdjUm4UPmOCrWUafR9/Q==}
+  minimatch@11.0.31:
+    resolution: {integrity: sha512-0VVQGntbs5RFfnaw6ANgBB/l2Vxwxah4TK+yhXnTkpSpnQiBksd+msHqiZj3qhn3iTwZpFWTXZPfnOQCMTtcfA==}
     engines: {node: 20 || >=22}
 
   minimatch@11.0.8:
@@ -5974,8 +5974,8 @@ packages:
     resolution: {integrity: sha512-1pTbQqH1wIwMi/eleQ5leFTTCkzFsPcgXNjwOA8YGGW/W4/kHT3dssE7Z6NH+zuqNLOzOB0uaD61yl7cAcVhgg==}
     engines: {node: 18 || 20 || >=22}
 
-  path-scurry@4.1.6:
-    resolution: {integrity: sha512-s/ShmLvkGuw2IJ86bTLN+/CdttmMGWtmRjpgeaWCgisossA+iAxvIGuwaQvmTjNap7GXDgoN6Dan+X9G7z8I1g==}
+  path-scurry@4.1.8:
+    resolution: {integrity: sha512-Mv6fY5Eyc8PaF4BzBYbAWaTzpcF8nEzFF9O6hRVuiPI7TdJg5HYVtqgkilP8HbGAHpfHzI5jtlaB8GDKFMAr3Q==}
     engines: {node: 20 || >=22}
 
   path-to-regexp@6.3.0:
@@ -6231,8 +6231,8 @@ packages:
     resolution: {integrity: sha512-g6QUff04oZpHs0eG5p83rFLhHeV00ug/Yf9nZM6fLeUrPguBTkTQOdpAWWspMh55TZfVQDPaN3NQJfbVRAxdIw==}
     engines: {iojs: '>=1.0.0', node: '>=0.10.0'}
 
-  rimraf@6.1.6:
-    resolution: {integrity: sha512-pM3zwgzD1R0teSBwc/fPtyCmfdrU/xz6eS/3zK0obbTmDV1Pg50ep2qnSiXO4On71AMBgsSSrnET5U12OtYdlw==}
+  rimraf@6.1.7:
+    resolution: {integrity: sha512-8teZyUZp1sTo/leSqn0t5ok9SxRS7Lxrdsu5J0fwu5jw4kOyzYV1LOAkO+CqmEuwvVxJPBwYsq2FCM3SiehO3w==}
     engines: {node: 20 || >=22}
     hasBin: true
 
@@ -7192,10 +7192,6 @@ packages:
   webidl-conversions@3.0.1:
     resolution: {integrity: sha512-2JAn3z8AR6rjK8Sm8orRC0h/bcl/DqL7tRPdGZ4I1CjdF+EaMLmYxBHyXuKL849eucPFhvBoxMsflfOb8kxaeQ==}
 
-  webpack-sources@3.6.0:
-    resolution: {integrity: sha512-EIMmPVvNI0CYXyRPp34F2Qk7W37/BZVZIofS6LAUnrNjCVahS+hO4mxwFJDjQjODTGZDtVzLYoN2+1dYkhk9qA==}
-    engines: {node: '>=10.13.0'}
-
   webpack-sources@3.8.1:
     resolution: {integrity: sha512-OjcooOB+EABwfODAWGMN+SU8RLET9q1maeasrRq1gHprkMwRV0N6xwEOrZsHyZPuNFBaY6StBn9TZUIOgXPHig==}
     engines: {node: '>=10.13.0'}
@@ -7810,7 +7806,7 @@ snapshots:
 
   '@cloudflare/workers-types@5.20261217.1': {}
 
-  '@cloudflare/workers-types@5.20261223.1': {}
+  '@cloudflare/workers-types@5.20261227.1': {}
 
   '@cloudflare/workers-utils@0.67.1(vitest@5.1.2)':
     dependencies:
@@ -8025,7 +8021,7 @@ snapshots:
     dependencies:
       '@iconify/types': 2.0.0
 
-  '@iconify-json/devicon@1.2.95':
+  '@iconify-json/devicon@1.2.96':
     dependencies:
       '@iconify/types': 2.0.0
 
@@ -8037,7 +8033,7 @@ snapshots:
     dependencies:
       '@iconify/types': 2.0.0
 
-  '@iconify-json/material-icon-theme@1.2.78':
+  '@iconify-json/material-icon-theme@1.2.79':
     dependencies:
       '@iconify/types': 2.0.0
 
@@ -8057,7 +8053,7 @@ snapshots:
     dependencies:
       '@iconify/types': 2.0.0
 
-  '@iconify-json/simple-icons@1.2.107':
+  '@iconify-json/simple-icons@1.2.108':
     dependencies:
       '@iconify/types': 2.0.0
 
@@ -8077,7 +8073,7 @@ snapshots:
     dependencies:
       '@iconify/types': 2.0.0
 
-  '@iconify/json@2.2.573':
+  '@iconify/json@2.2.574':
     dependencies:
       '@iconify/types': 2.0.0
       pathe: 2.0.3
@@ -8208,7 +8204,7 @@ snapshots:
 
   '@isaacs/nonrecursive-glob-match@1.1.0': {}
 
-  '@isaacs/nonrecursive-glob-match@1.1.13': {}
+  '@isaacs/nonrecursive-glob-match@1.1.14': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
@@ -12629,10 +12625,10 @@ snapshots:
       minipass: 7.1.3
       path-scurry: 3.0.0
 
-  glob@15.0.15:
+  glob@15.0.20:
     dependencies:
-      minimatch: 11.0.27
-      path-scurry: 4.1.6
+      minimatch: 11.0.31
+      path-scurry: 4.1.8
 
   global-directory@4.0.1:
     dependencies:
@@ -13479,9 +13475,9 @@ snapshots:
     dependencies:
       brace-expansion: 5.0.13
 
-  minimatch@11.0.27:
+  minimatch@11.0.31:
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.13
+      '@isaacs/nonrecursive-glob-match': 1.1.14
       brace-expansion: 5.1.6
 
   minimatch@11.0.8:
@@ -14063,7 +14059,7 @@ snapshots:
       lru-cache: 11.5.3
       minipass: 7.1.3
 
-  path-scurry@4.1.6: {}
+  path-scurry@4.1.8: {}
 
   path-to-regexp@6.3.0: {}
 
@@ -14330,9 +14326,9 @@ snapshots:
 
   reusify@1.1.0: {}
 
-  rimraf@6.1.6:
+  rimraf@6.1.7:
     dependencies:
-      glob: 15.0.15
+      glob: 15.0.20
       package-json-from-dist: 1.0.1
 
   robust-predicates@3.0.3: {}
@@ -15627,8 +15623,6 @@ snapshots:
 
   webidl-conversions@3.0.1: {}
 
-  webpack-sources@3.6.0: {}
-
   webpack-sources@3.8.1: {}
 
   webpack-virtual-modules@0.6.2: {}
@@ -15653,7 +15647,7 @@ snapshots:
       schema-utils: 4.3.3
       tapable: 2.3.3
       watchpack: 2.5.2
-      webpack-sources: 3.6.0
+      webpack-sources: 3.8.1
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
@@ -15692,7 +15686,7 @@ snapshots:
       schema-utils: 4.3.3
       tapable: 2.3.3
       watchpack: 2.5.2
-      webpack-sources: 3.6.0
+      webpack-sources: 3.8.1
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
