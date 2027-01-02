@@ -207,8 +207,8 @@ catalogs:
       specifier: ^1.2.30
       version: 1.2.30
     '@iconify-json/devicon':
-      specifier: ^1.2.96
-      version: 1.2.96
+      specifier: ^1.2.97
+      version: 1.2.97
     '@iconify-json/healthicons':
       specifier: ^1.2.19
       version: 1.2.19
@@ -216,8 +216,8 @@ catalogs:
       specifier: ^1.2.21
       version: 1.2.21
     '@iconify-json/material-icon-theme':
-      specifier: ^1.2.79
-      version: 1.2.79
+      specifier: ^1.2.80
+      version: 1.2.80
     '@iconify-json/mdi':
       specifier: ^1.2.3
       version: 1.2.3
@@ -240,8 +240,8 @@ catalogs:
       specifier: ^1.2.3
       version: 1.2.3
     '@iconify/json':
-      specifier: ^2.2.574
-      version: 2.2.574
+      specifier: ^2.2.575
+      version: 2.2.575
   lint:
     tsrs:
       specifier: 7.1.0
@@ -393,7 +393,7 @@ importers:
         version: 1.2.30
       '@iconify-json/devicon':
         specifier: catalog:iconify
-        version: 1.2.96
+        version: 1.2.97
       '@iconify-json/healthicons':
         specifier: catalog:iconify
         version: 1.2.19
@@ -402,7 +402,7 @@ importers:
         version: 1.2.21
       '@iconify-json/material-icon-theme':
         specifier: catalog:iconify
-        version: 1.2.79
+        version: 1.2.80
       '@iconify-json/mdi':
         specifier: catalog:iconify
         version: 1.2.3
@@ -426,7 +426,7 @@ importers:
         version: 1.2.3
       '@iconify/json':
         specifier: catalog:iconify
-        version: 2.2.574
+        version: 2.2.575
       '@slidev/addon-comark':
         specifier: catalog:slidev
         version: 53.7.0(18fdd96a1f3b8a4efc0eb429d358d837)
@@ -1159,8 +1159,8 @@ packages:
   '@iconify-json/carbon@1.2.30':
     resolution: {integrity: sha512-54GoLfi17qzhbdwOAbYvzpRBz2QNYAekghLyEHv1GpQN/Jmd3c/la8T71109n8lfmyWknPcLi/+OTAIT1VL0IA==}
 
-  '@iconify-json/devicon@1.2.96':
-    resolution: {integrity: sha512-rfvESd26aFnYh9xz1WOXthKedy7D2ylrVs/FLJgRFmKeboa+LC16H5zNBbkKkBBSLwnXLKN7t7hAauR4O2I3cw==}
+  '@iconify-json/devicon@1.2.97':
+    resolution: {integrity: sha512-OtxCP4OhNHuLESQS1CGd/GAAwKEDki3BUgzt7G0RfyHGs4B4TEOrMGMOIETC2YAyDTDtYbzgM8aWuKf+j0S77Q==}
 
   '@iconify-json/healthicons@1.2.19':
     resolution: {integrity: sha512-jRaKa56h4awlupz6s9tD6HA8DiwD2TdTIbUx1cFq9egQ44vij9f++A0TPKE/vXS6agm1MCwlIGBCjeYRletsgw==}
@@ -1168,8 +1168,8 @@ packages:
   '@iconify-json/logos@1.2.21':
     resolution: {integrity: sha512-iGTg0qaVfEvrmz7Cml9zDlv8S5wSOjn9Jg4MoTml9o/GKpMDbeF/tgtbPfR7/0UhzMnBfmmiKeyG6hlR3KpaaA==}
 
-  '@iconify-json/material-icon-theme@1.2.79':
-    resolution: {integrity: sha512-ixQrQqb7jApxyrXHDOJhdacKaxVlZ2azkGQMjjER1P18iyiJWIcuk5iDYD01ng0XHNyRS0Y7SnW0++ju3VoYnA==}
+  '@iconify-json/material-icon-theme@1.2.80':
+    resolution: {integrity: sha512-DOxcLBM3Xl1RDMvSfN2v3aIWfTO0uKd96+LvIG/FvcIlRNoIlURi4pqWV2K+kSpOiIBaJ9Rsp7y60SE4wIDwUQ==}
 
   '@iconify-json/mdi@1.2.3':
     resolution: {integrity: sha512-O3cLwbDOK7NNDf2ihaQOH5F9JglnulNDFV7WprU2dSoZu3h3cWH//h74uQAB87brHmvFVxIOkuBX2sZSzYhScg==}
@@ -1198,8 +1198,8 @@ packages:
   '@iconify-json/uim@1.2.3':
     resolution: {integrity: sha512-rCOU5nrRbcg5s5ZhL9Esoj/acyPeb6hPetVQYMJ18/wJwYsQtcwrFJXy6XOwyFs9TTLnjFGynLJO/TYihOQtDg==}
 
-  '@iconify/json@2.2.574':
-    resolution: {integrity: sha512-u7mqQ3qYpJIFicbme9j9JN0VdveY3OzTL77Cnvj0m3E87MKjRlL7ZAVZZJmOZ0o10IA/toMC5S6jXQLgXvDW1w==}
+  '@iconify/json@2.2.575':
+    resolution: {integrity: sha512-+ly28wgkv7h3/IAt14ij0kWNl3vnNILYt+dBHjor7E24USqHNJCHn7u4jM8j02gq5UZ4Gi2OZUMijQZSYdpN7w==}
 
   '@iconify/types@2.0.0':
     resolution: {integrity: sha512-+wluvCrRhXrhyOmRDJ3q8mux9JkKy5SJ/v8ol2tu4FVjyYvtEzkc/3pK15ET6RKg4b4w4BmTk1+gsCUhf21Ykg==}
@@ -7763,7 +7763,7 @@ snapshots:
     dependencies:
       '@iconify/types': 2.0.0
 
-  '@iconify-json/devicon@1.2.96':
+  '@iconify-json/devicon@1.2.97':
     dependencies:
       '@iconify/types': 2.0.0
 
@@ -7775,7 +7775,7 @@ snapshots:
     dependencies:
       '@iconify/types': 2.0.0
 
-  '@iconify-json/material-icon-theme@1.2.79':
+  '@iconify-json/material-icon-theme@1.2.80':
     dependencies:
       '@iconify/types': 2.0.0
 
@@ -7815,7 +7815,7 @@ snapshots:
     dependencies:
       '@iconify/types': 2.0.0
 
-  '@iconify/json@2.2.574':
+  '@iconify/json@2.2.575':
     dependencies:
       '@iconify/types': 2.0.0
       pathe: 2.0.3
