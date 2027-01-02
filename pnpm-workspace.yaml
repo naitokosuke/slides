@@ -9,12 +9,12 @@ packages:
 
 catalogs:
   slidev:
-    "@slidev/addon-comark": ^53.7.0
-    "@slidev/cli": ^53.7.0
-    "@slidev/client": ^53.7.0
+    "@slidev/addon-comark": ^54.0.0
+    "@slidev/cli": ^54.0.0
+    "@slidev/client": ^54.0.0
     "@slidev/theme-default": latest
     "@slidev/theme-seriph": latest
-    "@slidev/types": ^53.7.0
+    "@slidev/types": ^54.0.0
     vue: ^3.5.48
     vue-router: ^5.7.7
     "@vueuse/integrations": ^15.1.0
