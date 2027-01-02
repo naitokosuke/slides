@@ -42,7 +42,7 @@ catalogs:
     vize: ^0.935.0
     # Experimental checker for `vize check`; only prereleases are published, so pin exactly
     # Keep it equal to the tsrs that vite-plus depends on, so only one copy is installed
-    tsrs: 7.1.0
+    tsrs: 7.1.1
 
   script:
     gunshi: ^0.37.3
